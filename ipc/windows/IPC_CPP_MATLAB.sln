@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33530.505
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IPC_CPP_MATLAB", "IPC_CPP_MATLAB.vcxproj", "{D6FD70CF-41D3-4523-AB4D-E826E0F3B917}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|x64 = Debug|x64
+        Debug|x86 = Debug|x86
+        Release|x64 = Release|x64
+        Release|x86 = Release|x86
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Debug|x64.ActiveCfg = Debug|x64
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Debug|x64.Build.0 = Debug|x64
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Debug|x86.ActiveCfg = Debug|Win32
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Debug|x86.Build.0 = Debug|Win32
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Release|x64.ActiveCfg = Release|x64
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Release|x64.Build.0 = Release|x64
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Release|x86.ActiveCfg = Release|Win32
+        {D6FD70CF-41D3-4523-AB4D-E826E0F3B917}.Release|x86.Build.0 = Release|Win32
+    EndGlobalSection
+    GlobalSection(SolutionProperties) = preSolution
+        HideSolutionNode = FALSE
+    EndGlobalSection
+    GlobalSection(ExtensibilityGlobals) = postSolution
+        SolutionGuid = {C17EFB04-8640-4170-B37C-066F2945C668}
+    EndGlobalSection
+EndGlobal
