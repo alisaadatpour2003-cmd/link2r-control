@@ -19,12 +19,21 @@ Toolbox, and Optimization Toolbox. Run the scripts from the simulation
 directory. Each valid candidate evaluates a long simulation using a 1 ms step,
 so the full optimization takes substantial time.
 
+For a single simulation, run this from the MATLAB editor or Command Window with the current folder set to `simulation`:
+
+~~~matlab
+trackingCost = run_simulation([0.5, 0.5, 3, 0.3])
+~~~
+
+The returned scalar is the mean squared state-tracking error over the simulation. The sequential tuning script evaluates candidate weights and reports the lowest observed cost.
+
 ## Companion experiments
 
 - [MATLAB/C++ shared memory](ipc) uses two memory-mapped ring buffers with
   records of the form [tag, value, timestamp]. The Windows C++ project expects
   Eigen 3.4.0 in an eigen-3.4.0 directory next to the Visual Studio solution.
   Initialize the maps with the MATLAB script before launching the C++ program.
+- [CUDA/MATLAB logging experiment](experiments/cuda-ipc) preserves a GPU workspace and a memory-mapped log reader from the Robot_Control backup.
 - [Windows timing](experiments/windows-timing) measures periodic-loop jitter
   with the performance counter, thread affinity and thread priority.
 - [AX-12 serial prototype](experiments/ax12-serial) demonstrates the motor's
